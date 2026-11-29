@@ -1,0 +1,15 @@
+{
+  "name": "bkln5197-npm-login-names",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test fixture for BKLN-5197: vulnerable packages named like login words; every login in it is fake.",
+  "scripts": {
+    "test": "node scripts/check.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "8.5.1",
+    "next-auth": "4.10.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
